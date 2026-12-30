@@ -13,11 +13,9 @@
   "required": true,
   "status": "complete",
   "diff_hash": "4d04b4f3e71d50ef4e1b6373efa612bb0a5ddf07821be25ff751958f6e871e33",
-  "answer_digest": "7570b024bb036c53b434afd61129ccf117242c0daa1bae5d004458ad3babdfde",
-  "review_fingerprint": "a676de9f1ed1cfacbd14d47415a07d915f37cf7c1dcd50c8fbeeba5aeaaa1c30",
+  "answer_digest": "538dacbcb6dbc69c65888ae7554377dbbb60900422f7d30086375b20d5dc4833",
+  "review_fingerprint": "f643976f64bcf4768d868375aee025b920f57bd6bf3ff479084b9ce77a7a16d5",
   "schema_version": 1,
   "change_id": "I6bff0a4addec160a0418fd3f5fc0a5791faa4292",
-  "workbench_started": false,
-  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgifVxbRlG9pZWJolQJkXygLOO5G\nhT4uhIM9Vh9O87/ucAAAAQY29kZXRyaWFsLXJldmlldwAAAAAAAAAGc2hhNTEyAAAAUwAA\nAAtzc2gtZWQyNTUxOQAAAEB1Gm9S/iFWh3QLr4GKglk9d8nXc9wA2sYvaiVLeQWx7g+f6L\nGB4TsdbiYhA3b7JTsqdSaWKdmdvP4/+q4MuC8O\n-----END SSH SIGNATURE-----\n",
-  "key_fingerprint": "SHA256:3XclZBZK5udptJYxUQEm4I2ZDbOzO8S937Qxs9Nt70U"
+  "workbench_started": false
 }
